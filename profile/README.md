@@ -1,12 +1,12 @@
-# VideoFlow 🎬
+# VideoLens 🎬
 
 **AI-Powered Video Analysis** — 智能视频分析平台
 
-🌐 [官网](https://videoflow.cc) · ✉️ [联系我们](mailto:support@videoflow.cc)
+🌐 [官网](https://videolens.cc) · ✉️ [联系我们](mailto:support@videolens.cc)
 
 ---
 
-VideoFlow 利用先进的 AI 技术，为视频内容提供智能分析和内容理解。
+VideoLens 利用先进的 AI 技术，为视频内容提供智能分析和内容理解。
 
 ### ✨ 核心功能
 - 🔍 智能分镜识别
@@ -15,5 +15,5 @@ VideoFlow 利用先进的 AI 技术，为视频内容提供智能分析和内容
 - 🌍 多语言支持（11种语言）
 
 ### 📫 联系我们
-- Website: https://videoflow.cc
-- Email: support@videoflow.cc
+- Website: https://videolens.cc
+- Email: support@videolens.cc
